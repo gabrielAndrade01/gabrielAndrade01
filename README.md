@@ -1,4 +1,4 @@
-### Olá, eu sou Gabriel Andrade! 👋
+### Olá, meu nome é Gabriel Andrade! 👋
 
 Sou estudante de **Engenharia de Software** e desenvolvedor **Full-Stack** em formação, apaixonado por transformar ideias em soluções funcionais através do código. Atualmente, estou focado em consolidar minha base de desenvolvimento web e lógica de programação, construindo projetos práticos e buscando minha primeira oportunidade de **estágio** na área de tecnologia.
 
